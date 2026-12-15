@@ -40,6 +40,6 @@ Suggests:
     usethis,
     testthat (>= 3.0.0)
 VignetteBuilder: knitr
-URL: https://github.com/Barefoot-Ocean/bfo.db, https://barefoot-ocean.github.io/bfo.db
-BugReports: https://github.com/Barefoot-Ocean/bfo.db/issues
+URL: https://github.com/Blue-Ventures-Conservation/bfo.db, https://blue-ventures-conservation.github.io/bfo.db
+BugReports: https://github.com/Blue-Ventures-Conservation/bfo.db/issues
 RoxygenNote: 7.3.3
