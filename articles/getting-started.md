@@ -5,8 +5,8 @@ Barefoot Ocean database and pull data into R. **No prior
 package-development experience is assumed** — if you can run code in
 RStudio, you can follow along.
 
-[bfo.db](https://github.com/Barefoot-Ocean/bfo.db) gives you one object,
-`DatabaseConnector`, that:
+[bfo.db](https://github.com/Blue-Ventures-Conservation/bfo.db) gives you
+one object, `DatabaseConnector`, that:
 
 - opens a secure (encrypted) connection to the database,
 - lets you read database *views* into R, and

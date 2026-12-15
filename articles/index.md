@@ -3,4 +3,4 @@
 ### Guides
 
 - [Getting started with
-  bfo.db](https://barefoot-ocean.github.io/bfo.db/articles/getting-started.md):
+  bfo.db](https://blue-ventures-conservation.github.io/bfo.db/articles/getting-started.md):

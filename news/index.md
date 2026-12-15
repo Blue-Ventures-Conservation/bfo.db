@@ -38,7 +38,7 @@
   database host/user/password are secrets (keep them in
   `config.yml`/`.Renviron`, never in git) while the CA bundle is public.
 - Added a **“Getting started”** vignette
-  ([`vignette("getting-started")`](https://barefoot-ocean.github.io/bfo.db/articles/getting-started.md)).
+  ([`vignette("getting-started")`](https://blue-ventures-conservation.github.io/bfo.db/articles/getting-started.md)).
 - Added a **pkgdown** website (`_pkgdown.yml`) built and deployed to
   GitHub Pages by a new `pkgdown` GitHub Actions workflow.
 

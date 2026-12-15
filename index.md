@@ -1,8 +1,8 @@
 # 📦 How to Install and Use the `{bfo.db}` Package in R
 
 This guide will walk you through installing and using the
-[bfo.db](https://github.com/Barefoot-Ocean/bfo.db) R package to interact
-with the BFO database.
+[bfo.db](https://github.com/Blue-Ventures-Conservation/bfo.db) R package
+to interact with the BFO database.
 
 ------------------------------------------------------------------------
 
@@ -53,12 +53,13 @@ Wait until you see a message like:
 
 ## 🔌 Step 3: Install the `{bfo.db}` Package
 
-To install the [bfo.db](https://github.com/Barefoot-Ocean/bfo.db)
-package (recommended version `v0.3.0`), run:
+To install the
+[bfo.db](https://github.com/Blue-Ventures-Conservation/bfo.db) package
+(recommended version `v0.3.0`), run:
 
 ``` r
 
-pak::pak("Barefoot-Ocean/bfo.db@v0.3.0", upgrade = TRUE)
+pak::pak("Blue-Ventures-Conservation/bfo.db@v0.3.0", upgrade = TRUE)
 ```
 
 This version is recommended for stable database interaction.
@@ -435,13 +436,14 @@ Sys.getenv("BFO_DB_HOST")
 
 ### GitHub access (for installing the package)
 
-1.  **GitHub Access**: Make sure you are a **member of the
-    `Barefoot-Ocean` organization** on GitHub. If not, you won’t be able
-    to access the private repository.
+The package lives in the public
+[`Blue-Ventures-Conservation/bfo.db`](https://github.com/Blue-Ventures-Conservation/bfo.db)
+repository, so no GitHub account or organization membership is needed to
+install it.
 
-2.  **Authentication Token (Optional but Recommended)**: Adding a GitHub
-    token to your `.Renviron` file helps avoid GitHub rate limits during
-    package installation.
+**Authentication Token (Optional but Recommended)**: Adding a GitHub
+token to your `.Renviron` file helps avoid GitHub rate limits during
+package installation. A token with no extra scopes is enough.
 
 ### Add a GitHub Token to `.Renviron`
 
@@ -497,9 +499,9 @@ You can create a new token at: <https://github.com/settings/tokens>
 
 ## Development notes (only for developers)
 
-[bfo.db](https://github.com/Barefoot-Ocean/bfo.db) is an R package that
-facilitates database connections and view retrieval using `RPostgres`,
-`pool`, and other related packages.
+[bfo.db](https://github.com/Blue-Ventures-Conservation/bfo.db) is an R
+package that facilitates database connections and view retrieval using
+`RPostgres`, `pool`, and other related packages.
 
 ### Installation
 
@@ -507,8 +509,8 @@ You can install the development version of `bfo.db` from GitHub:
 
 ``` r
 
-devtools::install_github("Barefoot-Ocean/bfo.db")
-remotes::install_github("Barefoot-Ocean/bfo.db")
+devtools::install_github("Blue-Ventures-Conservation/bfo.db")
+remotes::install_github("Blue-Ventures-Conservation/bfo.db")
 ```
 
 ### Usage
@@ -612,7 +614,7 @@ RDS CA bundles under `inst/cert/`. To cut a new release:
     ```
 
 6.  Commit, tag, and push the release (tag must match the version so
-    `pak::pak("Barefoot-Ocean/bfo.db@vX.Y.Z")` resolves):
+    `pak::pak("Blue-Ventures-Conservation/bfo.db@vX.Y.Z")` resolves):
 
     ``` bash
     git tag v0.3.0
